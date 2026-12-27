@@ -1,0 +1,39 @@
+name: 카드 조절 오류 제보
+description: 판정과 설정, 실행 문제를 알려 주세요.
+title: "[카드 조절] "
+body:
+  - type: input
+    id: mod-version
+    attributes:
+      label: 모드 버전
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: FM 버전
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 윈도우 버전, 스토어, BepInEx 버전과 함께 쓰는 모드
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 순서와 예상한 결과, 실제 결과
+      description: 세 가지 설정값과 구두 경고에서 추가된 카드인지, 첫 경고인지 누적 퇴장인지 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 스크린샷
+      description: 개인 정보는 가린 뒤 첨부해 주세요.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 카드 조절 진단 ZIP
+      description: Collect-CardTuner.cmd로 만든 파일을 열어 확인한 뒤 직접 첨부해 주세요. 세이브는 올리지 마세요.
